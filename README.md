@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.lightshot.app/B0Wz9ogNTk6JKntvuulshQ.gif" width="100%">
+  <img src="https://img.lightshot.app/oy8NpelsTS-FwWkIzsSggA.gif" width="100%">
 </p>
 
 
